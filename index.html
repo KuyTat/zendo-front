@@ -10,8 +10,10 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
       integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
       crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
+      referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   </head>
 
   <style>
@@ -23,7 +25,7 @@
     swiper-slide {
       text-align: center;
       font-size: 18px;
-      background: #444;
+      /* background: #444; */
       display: flex;
       justify-content: center;
       align-items: center;
@@ -35,6 +37,50 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+    }
+
+    /* Scroll-to-top button style */
+    #toTopBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 45px;
+      height: 45px;
+      border: none;
+      border-radius: 50%;
+      background-color: #333;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      /* Start hidden */
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(30px);
+
+      /* Animation transition */
+      transition: all 0.4s ease;
+    }
+
+    /* Show with fade-in + slide-up */
+    #toTopBtn.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    /* Hover effect */
+    #toTopBtn:hover {
+      background-color: #555;
+      transform: translateY(-3px);
+    }
+
+    /* Smooth scrolling for all page jumps */
+    html {
+      scroll-behavior: smooth;
     }
   </style>
 
@@ -52,8 +98,7 @@
         <div class="menu-center">
           <img
             src="https://zandokh.com/images/ZANDO-NEW-LOGO-2025.png"
-            alt=""
-          />
+            alt="" />
         </div>
         <div class="menu-right">
           <ul>
@@ -84,8 +129,7 @@
         <swiper-slide>
           <img
             src="https://zandokh.com/image/catalog/banner/2025/ZANDO/October/70OFFPB_Main%20(2160x1066).jpg"
-            alt=""
-          />
+            alt="" />
 
           <div class="btn-slid">
             <button>shop men</button>
@@ -95,8 +139,7 @@
         <swiper-slide>
           <img
             src="https://zandokh.com/image/catalog/banner/2025/ZANDO/October/Zando%20app%20banner.jpg"
-            alt=""
-          />
+            alt="" />
           <div class="btn-slid">
             <button style="border: black solid 3px; color: black">
               shop now
@@ -106,8 +149,7 @@
         <swiper-slide>
           <img
             src="https://zandokh.com/image/catalog/banner/2025/ZANDO/September/50OFF_Main%20(2160x1066).jpg"
-            alt=""
-          />
+            alt="" />
           <div class="btn-slid">
             <button>shop men</button>
             <button>shop women</button>
@@ -122,45 +164,38 @@
         <a href="">
           <img
             src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/ZandoNoBorder.jpg"
-            alt=""
-          />
+            alt="" />
         </a>
       </div>
       <div class="items-brand">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/Ten11NoBorder.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
       <div class="items-brand">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/RoutineNoBorder.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
       <div class="items-brand">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/GatoniNoBorder.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
       <div class="items-brand">
         <img
           src="https://zandokh.com/image/catalog/logo/361/361NoBorder.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
       <div class="items-brand">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/SisburmaTextNoBorder.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
       <div class="items-brand">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/PomeloTextNoBorder.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
     </div>
 
@@ -170,20 +205,17 @@
       <div class="item-style">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Oct/lifestify.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
       <div class="item-style">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Oct/lifestify.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
       <div class="item-style">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Oct/lifestify.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
     </div>
 
@@ -192,16 +224,431 @@
       <div class="life-style-box">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Oct/Tops.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
       <div class="life-style-box">
         <img
           src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Oct/Bottoms.jpg"
-          alt=""
-        />
+          alt="" />
       </div>
     </div>
+    <!-- contain item -->
+    <div class="container-width contain-item">
+      <div class="txt-title-card">
+        <h1>🛍️ Water Festival Steals!</h1>
+        <a href="">Shop More</a>
+      </div>
+      <div class="box-card">
+        <swiper-container
+          class="mySwiper"
+          slides-per-view="4"
+          centered-slides="false"
+          space-between="20"
+          pagination="true"
+          pagination-type="fraction"
+          navigation="true">
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+
+          <!-- <swiper-slide>Slide 2</swiper-slide>
+          <swiper-slide>Slide 3</swiper-slide>
+          <swiper-slide>Slide 4</swiper-slide> -->
+        </swiper-container>
+
+        <!-- <div class="cards">
+          <div class="img-card">
+            <span class="dis">50%</span>
+            <img
+              src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+              alt="" />
+            <span class="bran">TEN11 </span>
+          </div>
+          <div class="txt-contain-card">
+            <span class="txt-left"
+              ><span>US $8.38 <span>US $20.95</span></span>
+              <span>Mini Dresses</span>
+            </span>
+            <span><i class="fa-regular fa-heart"></i></span>
+          </div>
+        </div> -->
+
+        <!-- <div class="cards"></div>
+        <div class="cards"></div>
+        <div class="cards"></div> -->
+      </div>
+    </div>
+    <div class="container-width contain-item">
+      <div class="txt-title-card">
+        <h1>🛍️ Water Festival Steals!</h1>
+        <a href="">Shop More</a>
+      </div>
+      <div class="box-card">
+        <swiper-container
+          class="mySwiper"
+          slides-per-view="4"
+          centered-slides="false"
+          space-between="20"
+          pagination="true"
+          pagination-type="fraction"
+          navigation="true">
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+          <swiper-slide>
+            <div class="cards">
+              <div class="img-card">
+                <span class="dis">-50%</span>
+                <img
+                  src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+                  alt="" />
+                <span class="bran">TEN11 </span>
+              </div>
+              <div class="txt-contain-card">
+                <span class="txt-left"
+                  ><span>US $8.38 <span>US $20.95</span></span>
+                  <span class="txt-align">Mini Dresses</span>
+                  <ul>
+                    <li></li>
+                    <li></li>
+                  </ul>
+                </span>
+                <span><i class="fa-regular fa-heart"></i></span>
+              </div>
+            </div>
+          </swiper-slide>
+
+          <!-- <swiper-slide>Slide 2</swiper-slide>
+          <swiper-slide>Slide 3</swiper-slide>
+          <swiper-slide>Slide 4</swiper-slide> -->
+        </swiper-container>
+
+        <!-- <div class="cards">
+          <div class="img-card">
+            <span class="dis">50%</span>
+            <img
+              src="https://zandokh.com/image/cache/catalog/products/2025-06/22225041436/Look2p3-cr-450x672.jpg"
+              alt="" />
+            <span class="bran">TEN11 </span>
+          </div>
+          <div class="txt-contain-card">
+            <span class="txt-left"
+              ><span>US $8.38 <span>US $20.95</span></span>
+              <span>Mini Dresses</span>
+            </span>
+            <span><i class="fa-regular fa-heart"></i></span>
+          </div>
+        </div> -->
+
+        <!-- <div class="cards"></div>
+        <div class="cards"></div>
+        <div class="cards"></div> -->
+      </div>
+    </div>
+    <div class="container-width footer"></div>
+    <button id="toTopBtn">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
   </body>
 </html>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+<script>
+  const toTopBtn = document.getElementById("toTopBtn");
+
+  // Show button after scrolling down 200px
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 200) {
+      toTopBtn.classList.add("show");
+    } else {
+      toTopBtn.classList.remove("show");
+    }
+  });
+
+  // Scroll smoothly to top when clicked
+  toTopBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  });
+</script>
